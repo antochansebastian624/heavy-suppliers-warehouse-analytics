@@ -1,9 +1,4 @@
-"""Week 1: Data Foundation & Preparation.
 
-Run from the repository root:  python week-01/data_foundation.py
-Reads data/raw/*.csv. Writes reports to week-01/outputs and clean tables to data/processed.
-Source rows are never deleted or edited in place; problems are flagged.
-"""
 from pathlib import Path
 
 import pandas as pd
