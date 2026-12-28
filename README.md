@@ -1,7 +1,5 @@
 # End-to-End Business Intelligence & SQL Analytics Pipeline
 
-We study the data of a heavy-equipment spare-parts business with 6 branches, 30 products, 8 suppliers and 500 customers.
-
 ## Team
 - Scrum Master: (name)
 - Members: (names and roles)
@@ -35,8 +33,7 @@ Orders from 2019 to 2024. 1 crore = 10 million.
 
 Stock figures need confirmation before we rely on them.
 
-## Files
-- [Phase 1 notebook](phase-1_foundation_and_kpis.ipynb): code and results
+
 
 ## How to run
 1. Put the 12 CSV files in the same folder as the notebook.
