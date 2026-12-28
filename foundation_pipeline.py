@@ -4,13 +4,7 @@ import numpy as np
 import pandas as pd
 
 warnings.filterwarnings("ignore")
-
-
-# ==============================================================================
-# 0. LOAD ALL 12 DATASETS
-# ==============================================================================
-DATA_DIR = "."  # Update path if files are in a subfolder
-
+DATA_DIR = "."  
 files = {
     "branches": "branches.csv",
     "customers": "customers.csv",
@@ -56,9 +50,8 @@ for name, df in dfs.items():
 profile_df = pd.DataFrame(profile_records)
 print(profile_df.to_string(index=False))
 
-# ==============================================================================
+
 # 2. DATA CLEANING & QUALITY IMPROVEMENT
-# ==============================================================================
 print("\n" + "=" * 80)
 print("2. DATA CLEANING & QUALITY IMPROVEMENT")
 print("=" * 80)
@@ -105,9 +98,8 @@ dfs["products"]["width_cm"] = dims[1]
 dfs["products"]["height_cm"] = dims[2]
 dfs["products"]["volume_cm3"] = dims[0] * dims[1] * dims[2]
 
-# ==============================================================================
 # 3. DATA VALIDATION & CONSISTENCY CHECKS
-# ==============================================================================
+# 
 print("\n" + "=" * 80)
 print("3. DATA VALIDATION & CONSISTENCY CHECKS")
 print("=" * 80)
@@ -161,9 +153,8 @@ inv_recon["stock_variance"] = inv_recon["current_stock"] - inv_recon["running_ba
 print(f"\nInventory vs. Stock Ledger Mismatches: {(inv_recon['stock_variance'] != 0).sum()} of {len(inv_recon)} SKUs")
 print(inv_recon[["product_id", "branch_id", "opening_stock", "running_balance", "current_stock", "stock_variance"]].head(5).to_string(index=False))
 
-# ==============================================================================
+
 # 4. DATA INTEGRATION & DATASET MERGING
-# ==============================================================================
 print("\n" + "=" * 80)
 print("4. DATA INTEGRATION & DATASET MERGING")
 print("=" * 80)
@@ -259,9 +250,8 @@ print(f"Integrated AR Fact Shape:          {ar_fact.shape}")
 print(f"Integrated Stock Ledger Shape:     {ledger_fact.shape}")
 print(f"Integrated Inventory Fact Shape:   {inventory_fact.shape}")
 
-# ==============================================================================
 # 5. FEATURE ENGINEERING FOR ANALYTICS
-# ==============================================================================
+
 print("\n" + "=" * 80)
 print("5. FEATURE ENGINEERING FOR ANALYTICS")
 print("=" * 80)
@@ -317,9 +307,8 @@ ar_fact["days_past_due_at_payment"] = (ar_fact["last_payment_date"] - ar_fact["d
 
 print("Feature engineering completed across all 5 analytical fact tables.")
 
-# ==============================================================================
 # 6. DATA DICTIONARY & DOCUMENTATION
-# ==============================================================================
+
 print("\n" + "=" * 80)
 print("6. DATA DICTIONARY & DOCUMENTATION")
 print("=" * 80)
