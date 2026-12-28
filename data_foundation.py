@@ -207,6 +207,6 @@ def main():
     print(checks.to_string(index=False))
     print({n: df.shape for n, df in facts.items()})
 
-
 if __name__ == "__main__":
     main()
+
