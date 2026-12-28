@@ -64,8 +64,5 @@ Read these together with **Data quality findings** below. 1 crore = 10 million.
 - **Purchasing far exceeds sales:** procurement spend is about 13.6 times net sales, and ledger units in are about 18 times units out. This needs checking before the figures are used for decisions.
 - **Referential integrity:** all foreign key checks passed with no orphan records.
 
-## Recommended next steps
-1. Investigate the duplicate invoice and payment IDs, then recalculate the KPIs.
-2. Trace the 14 stock mismatches to their ledger movements.
-3. Check units and quantity logic in purchase orders and the stock ledger.
+
 
