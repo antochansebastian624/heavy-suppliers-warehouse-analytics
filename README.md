@@ -2,15 +2,6 @@
 
 A Python (pandas) pipeline that profiles, validates, integrates and analyses 12 related business tables covering sales, procurement, inventory and receivables.
 
-## What the pipeline does
-1. Profiles every table (rows, columns, duplicates, nulls, memory)
-2. Cleans the data
-3. Checks primary keys, foreign keys and stock consistency
-4. Builds fact tables for sales, procurement, receivables, stock ledger and inventory
-5. Engineers analytical features
-6. Exports a data dictionary (`data_dictionary_complete.csv`)
-7. Calculates executive KPIs and a supplier performance summary
-
 ## Dataset
 605,141 rows across 12 tables.
 
