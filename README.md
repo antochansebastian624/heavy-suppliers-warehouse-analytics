@@ -69,7 +69,3 @@ Read these together with **Data quality findings** below. 1 crore = 10 million.
 2. Trace the 14 stock mismatches to their ledger movements.
 3. Check units and quantity logic in purchase orders and the stock ledger.
 
-## How to run
-1. Install the libraries: `pip install pandas numpy`
-2. Put the 12 CSV files (such as `branches.csv`) in the same folder as `pipeline.py`.
-3. Run from that folder: `python pipeline.py`
